@@ -1,4 +1,4 @@
-const CACHE_NAME = 'color-palette-v3-bridge225-pngld';
+const CACHE_NAME = 'color-palette-v4-bridge225-pngld';
 const URLS_TO_CACHE = [
   '.',
   'index.html',
